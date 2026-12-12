@@ -35,3 +35,22 @@ Runnable JSP + Servlet examples for **Topic 3: JSP and SERVLET** (ICT Training).
 - The upload folder is created under the deployed webapp (`/uploads`).
 - MySQL connector JAR is already present in `WebContent/WEB-INF/lib/`. If you use a different MySQL version/port, update `DBUtil.java`.
 
+
+## DB commands
+
+mysql -u root -p (password is root)
+
+-- Show all databases
+SHOW DATABASES;
+
+-- Select/use a database
+USE ict_jsp_servlet;
+
+-- Show current database
+SELECT DATABASE();
+
+-- List tables in current database
+SHOW TABLES;
+
+SELECT * FROM students;
+

@@ -1,0 +1,12 @@
+﻿# Build artifacts
+**/build/
+**/target/
+*.class
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE (IntelliJ)
+*.iml
+.idea/

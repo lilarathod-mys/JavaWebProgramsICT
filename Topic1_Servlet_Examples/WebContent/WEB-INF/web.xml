@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_3_1.xsd"
+         version="6.0" metadata-complete="false">
+
+  <display-name>Topic1_Servlet_Examples</display-name>
+
+  <!-- Most servlets/filters are mapped using @WebServlet / @WebFilter annotations.
+       This web.xml is kept minimal for Servlet 3.1 containers (Tomcat 9). -->
+
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+  </welcome-file-list>
+
+  <session-config>
+    <session-timeout>30</session-timeout>
+  </session-config>
+</web-app>
+

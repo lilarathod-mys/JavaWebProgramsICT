@@ -1,4 +1,4 @@
-﻿package com.ict.app.servlet;
+package com.ict.app.servlet;
 
 import java.io.IOException;
 import jakarta.servlet.ServletException;

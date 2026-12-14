@@ -23,17 +23,21 @@ public class DBUtil {
     static {
         try {
             Class.forName("com.mysql.cj.jdbc.Driver");
+            System.out.println("[DB] MySQL driver loaded: com.mysql.cj.jdbc.Driver");
         } catch (ClassNotFoundException e) {
             // For older MySQL driver
             try {
                 Class.forName("com.mysql.jdbc.Driver");
+                System.out.println("[DB] MySQL driver loaded: com.mysql.jdbc.Driver");
             } catch (ClassNotFoundException ex) {
+                System.out.println("[DB] ERROR: MySQL JDBC driver not found. Put mysql-connector-j jar in WEB-INF/lib.");
                 ex.printStackTrace();
             }
         }
     }
 
     public static Connection getConnection() throws SQLException {
+        System.out.println("[DB] Connecting to " + URL + " as user=" + USER);
         return DriverManager.getConnection(URL, USER, PASSWORD);
     }
 }
